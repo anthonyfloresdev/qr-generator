@@ -1,46 +1,40 @@
-# Astro Starter Kit: Basics
+# Generador QR
 
-```sh
-pnpm create astro@latest -- --template basics
-```
+Generador de códigos QR personalizado desarrollado con Astro,
+React y TypeScript.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Características
 
-## 🚀 Project Structure
+- Generación de códigos QR
+- URLs
+- Texto
+- Redes WiFi
+- WhatsApp
+- Personalización de colores
+- Diferentes estilos de QR
+- Ajuste de tamaño
+- Soporte para logos
+- Procesamiento de imágenes en el navegador
+- Exportación
+- Diseño responsive
+- Sin registro
+- Sin almacenamiento de datos
 
-Inside of your Astro project, you'll see the following folders and files:
+## Tecnologías
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- Astro
+- React
+- TypeScript
+- Tailwind CSS
+- QR Code Styling
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Privacidad
 
-## 🧞 Commands
+Los datos introducidos y las imágenes utilizadas para generar
+los códigos QR se procesan directamente en el navegador.
 
-All commands are run from the root of the project, from a terminal:
+No se almacenan datos en un servidor.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## Autor
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Anthony Flores Boza

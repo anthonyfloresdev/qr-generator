@@ -1,11 +1,44 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "@/layouts/Layout.astro";
+import QRGenerator from "@/components/qr/QRGenerator";
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+  title="Generador QR | Generador de códigos QR"
+  description="Crea códigos QR personalizados para enlaces, WiFi, WhatsApp, email y más."
+>
+  <section
+    class="mx-auto flex min-h-[calc(100vh-9rem)] max-w-7xl items-center px-4 py-16 sm:px-6 lg:px-8"
+  >
+    <div class="mx-auto max-w-3xl text-center">
+      <span
+        class="mb-4 inline-flex rounded-full border border-slate-700 bg-slate-900 px-3 py-1 text-sm text-slate-300"
+      >
+        Gratis · Privado · Sin registro
+      </span>
+
+      <h1 class="text-4xl font-bold tracking-tight text-white sm:text-6xl">
+        Crea códigos QR
+        <span class="text-slate-400"> personalizados </span>
+      </h1>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
+        Genera códigos QR para tus enlaces, redes WiFi, WhatsApp, email y mucho
+        más. Personaliza su diseño y descárgalo directamente desde tu navegador.
+      </p>
+
+      <div class="mt-10">
+        <a
+          href="#generator"
+          class="inline-flex items-center rounded-lg bg-white px-6 py-3 font-medium text-slate-950 transition hover:bg-slate-200"
+        >
+          Crear mi código QR
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="generator">
+    <QRGenerator client:load />
+  </section>
 </Layout>
